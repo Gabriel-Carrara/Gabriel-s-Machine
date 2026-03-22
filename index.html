@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>SPTecher's Machine</title>
+    <style>
+        .resultado {
+            padding: 15px;
+            border: 1px solid #ccc;
+            display: inline-block;
+            margin-top: 10px;
+            border-radius: 10px;
+            min-width: 100px;
+            background-color: white; 
+        }
+    </style>
+</head>
+<body bgcolor="#00ffff" id="corpo">
+    <center>
+        <h1>Gabriel's Machine</h1>
+        <H3>Escreva um número em DECIMAL:</H3>
+        <input id="demo1" type="text" placeholder="Ex: 42">
+        <br><br>
+        <button onclick="converter()">Converter</button>
+        <br><br>
+        <button onclick="temaSPTecher()">Tema SPTecher</button>
+        <button onclick="temaClaro()">Tema Claro</button>
+        <button onclick="temaEscuro()">Tema Escuro</button>
+
+        <h3>Resultados:</h3>
+        <p>Octal: <div id="demo2" class="resultado"></div></p>
+        <p>Hexadecimal: <div id="demo3" class="resultado"></div></p>
+        <p>Binário: <div id="demo4" class="resultado"></div></p>
+    </center>
+
+    <script>
+        function converter() {
+            var decimal = Number(demo1.value);
+            demo2.innerHTML = decimal.toString(8);
+            demo3.innerHTML = decimal.toString(16).toUpperCase();
+            demo4.innerHTML = decimal.toString(2);
+        }
+
+        function temaSPTecher() {
+            corpo.style.background = "#00ffff";
+            corpo.style.color = "black";
+            demo2.style.backgroundColor = "white"; demo2.style.color = "black";
+            demo3.style.backgroundColor = "white"; demo3.style.color = "black";
+            demo4.style.backgroundColor = "white"; demo4.style.color = "black";
+        }
+
+        function temaClaro() {
+            corpo.style.background = "#f4f4f4";
+            corpo.style.color = "#333";
+            demo2.style.backgroundColor = "white"; demo2.style.color = "#333";
+            demo3.style.backgroundColor = "white"; demo3.style.color = "#333";
+            demo4.style.backgroundColor = "white"; demo4.style.color = "#333";
+        }
+
+        function temaEscuro() {
+            corpo.style.background = "#1a1a1a";
+            corpo.style.color = "white";
+            demo2.style.backgroundColor = "#333"; demo2.style.color = "white";
+            demo3.style.backgroundColor = "#333"; demo3.style.color = "white";
+            demo4.style.backgroundColor = "#333"; demo4.style.color = "white";
+        }
+    </script>
+</body>
+</html>
